@@ -63,9 +63,15 @@ The original analyses used `ctsgimme`. The fitting script uses `ctgimme` and
 `gimme` 0.7-18. Software versions and random starts may affect the estimates.
 Use the saved assignments to reproduce the reported subgroup comparisons.
 
-## Table 4
+## Tables 4 and 5
 
-`Table_4_counts.csv` gives the number of samples in which each method identified
-one to 60 groups (`k_1` through `k_60`) in the additional one-population
-conditions. The column `k_gt_1_percent` gives the percentage in which more than
-one group was identified. The scripts above simulate the three-subgroup design.
+The [additional simulations](revision_runs/) examine subgroup recovery when
+individuals differ in effect magnitude, series length, or measurement precision.
+To reproduce both tables from the saved results, run
+
+```sh
+Rscript revision_runs/summarize.R
+```
+
+`Table_4_counts.csv` gives the distribution of the number of groups identified
+by each method (`k_1` through `k_60`) when we generated a single group.
